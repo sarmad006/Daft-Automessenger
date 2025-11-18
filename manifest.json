@@ -1,0 +1,34 @@
+{
+"manifest_version": 3,
+"name": "Daft Auto Messenger",
+"version": "1.0.0",
+"description": "Autofill and help craft messages to landlords on Daft.ie and Rent.ie.",
+"action": {
+"default_popup": "popup/popup.html",
+"default_icon": "assets/icon.jpg"
+},
+"permissions": [
+"storage",
+"activeTab",
+"scripting"
+],
+"host_permissions": [
+"*://*.daft.ie/*",
+"*://*.rent.ie/*"
+],
+"background": {
+"service_worker": "background/background.js"
+},
+"content_scripts": [
+{
+"matches": ["*://*.daft.ie/*", "*://*.rent.ie/*"],
+"js": ["content/utils.js","content/autofill.js"],
+"run_at": "document_idle"
+}
+],
+"icons": {
+"16": "assets/icon.jpg",
+"48": "assets/icon.jpg",
+"128": "assets/icon.jpg"
+}
+}

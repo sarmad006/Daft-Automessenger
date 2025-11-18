@@ -1,0 +1,8 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0}
+.container{width:360px;padding:12px}
+h2{margin:0 0 10px 0}
+label{display:block;margin-top:8px;font-size:12px}
+input,textarea{width:100%;padding:8px;margin-top:4px;border:1px solid #ccc;border-radius:4px}
+.row{display:flex;gap:8px;margin-top:10px}
+button{flex:1;padding:8px;border-radius:6px;border:0;background:#2f80ed;color:#fff;cursor:pointer}
+.note{font-size:11px;color:#666;margin-top:10px}
